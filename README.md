@@ -6,7 +6,7 @@ O objetivo é reunir anotações, conceitos, exemplos e aprendizados sobre os fu
 
 ## Sobre o curso
 
-O curso aborda conceitos fundamentais para compreender como a computação funciona e como o pensamento computacional é aplicado na resolução de problemas.
+O curso apresenta conceitos fundamentais para compreender como a computação funciona e como o pensamento computacional pode ser aplicado na resolução de problemas.
 
 Ao longo das aulas, são explorados assuntos como processamento de dados, componentes de um sistema computacional, lógica de programação, algoritmos, estruturas de decisão, repetição e inteligência artificial no desenvolvimento de software.
 
@@ -15,7 +15,7 @@ Ao longo das aulas, são explorados assuntos como processamento de dados, compon
 - Compreender os fundamentos da computação e o processamento de dados.
 - Conhecer os componentes e as camadas de um sistema computacional.
 - Desenvolver o pensamento computacional e o raciocínio lógico.
-- Entender a estruturação de algoritmos e suas aplicações.
+- Entender a construção de algoritmos e suas aplicações.
 - Conhecer os fundamentos da lógica de programação.
 - Explorar conceitos relacionados ao desenvolvimento de software e à inteligência artificial.
 
@@ -23,8 +23,8 @@ Ao longo das aulas, são explorados assuntos como processamento de dados, compon
 
 | Aula | Conteúdo | Status |
 |:---:|---|:---:|
-| 01 | Mundo da computação | Concluída |
-| 02 | Explorando o pensamento computacional | Pendente |
+| 01 | [Mundo da computação](Aula%2001%20-%20Mundo%20da%20computação.md) | Concluída |
+| 02 | [Explorando o pensamento computacional](Aula%2002%20-%20Explorando%20o%20pensamento%20computacional.md) | Concluída |
 | 03 | Algoritmos, decisão e repetição | Pendente |
 | 04 | Lógica de programação | Pendente |
 | 05 | Mundo da programação | Pendente |
@@ -32,7 +32,7 @@ Ao longo das aulas, são explorados assuntos como processamento de dados, compon
 
 ## Organização do repositório
 
-Os conteúdos estão organizados individualmente por aula, facilitando a consulta e a atualização das anotações conforme o avanço nos estudos.
+Os conteúdos estão organizados individualmente por aula, permitindo consultar os assuntos estudados e acompanhar a evolução do aprendizado.
 
 ```text
 pensamento-computacional/
@@ -49,16 +49,29 @@ pensamento-computacional/
 
 ## Metodologia de estudo
 
-As anotações são organizadas a partir dos conteúdos apresentados nas aulas, reunindo definições, explicações, exemplos práticos e os principais aprendizados de cada assunto.
+As anotações são organizadas a partir dos conteúdos apresentados nas aulas, reunindo:
+
+- Definições e conceitos fundamentais.
+- Explicações dos assuntos estudados.
+- Exemplos para facilitar a compreensão.
+- Aplicações práticas dos conceitos.
+- Principais aprendizados de cada aula.
 
 O repositório será atualizado progressivamente, acompanhando a conclusão das aulas e a evolução do aprendizado.
+
+## Progresso dos estudos
+
+**39% concluído**
+
+- Aulas concluídas: 2 de 6.
+- Aulas restantes: 4.
 
 ## Informações do curso
 
 - **Instituição:** [Alura](https://www.alura.com.br/)
 - **Curso:** Pensamento Computacional: Fundamentos da Computação e Lógica de Programação
 - **Área de estudo:** Computação e Programação
-- **Aulas:** 6
+- **Total de aulas:** 6
 
 ---
 
