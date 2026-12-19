@@ -25,7 +25,7 @@ Ao longo das aulas, são explorados assuntos como processamento de dados, compon
 |:---:|---|:---:|
 | 01 | [Mundo da computação](Aula%2001%20-%20Mundo%20da%20computação.md) | Concluída |
 | 02 | [Explorando o pensamento computacional](Aula%2002%20-%20Explorando%20o%20pensamento%20computacional.md) | Concluída |
-| 03 | Algoritmos, decisão e repetição | Pendente |
+| 03 | [Algoritmos, decisão e repetição](Aula%2003%20-%20Algoritmos%2C%20decisão%20e%20repetição.md) | Concluída |
 | 04 | Lógica de programação | Pendente |
 | 05 | Mundo da programação | Pendente |
 | 06 | IA no desenvolvimento de software | Pendente |
@@ -61,10 +61,10 @@ O repositório será atualizado progressivamente, acompanhando a conclusão das 
 
 ## Progresso dos estudos
 
-**39% concluído**
+**3 de 6 aulas concluídas.**
 
-- Aulas concluídas: 2 de 6.
-- Aulas restantes: 4.
+- Aulas concluídas: 3.
+- Aulas restantes: 3.
 
 ## Informações do curso
 
